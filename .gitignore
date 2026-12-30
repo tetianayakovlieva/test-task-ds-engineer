@@ -1,0 +1,35 @@
+# Local Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Notebook, plotting, and test caches
+.ipynb_checkpoints/
+.ipython/
+.mplconfig/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# OS metadata and temporary editor/Office files
+.DS_Store
+Thumbs.db
+~$*
+*.swp
+*.swo
+*.tmp
+
+# Local secrets and agent configuration
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+
+# Supplied data, task document, notebooks, and model outputs are included.
